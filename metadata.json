@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Surgeon's Co-Pilot",
+  "description": "A dual-mode surgical AI: 'Retrospective Analysis' to identify faults/complications in uploaded videos, and 'Emergency Guidance' for real-time critical instruction.",
+  "requestFramePermissions": []
+}
